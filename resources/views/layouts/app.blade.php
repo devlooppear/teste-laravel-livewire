@@ -18,9 +18,11 @@
             };
         </script>
     @endif
+    <style>[x-cloak]{display:none!important}</style>
     @livewireStyles
 </head>
 <body class="bg-zinc-100 dark:bg-zinc-950 text-zinc-900 dark:text-zinc-100 min-h-screen antialiased">
+    @include('partials.flash-toasts')
     <main class="w-full min-h-screen mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 lg:py-10 max-w-7xl">
         @yield('slot')
     </main>
