@@ -1,61 +1,73 @@
-# Makefile: comandos rápidos para o ambiente
+# Busca de Produtos
 
-Este projeto possui um Makefile para facilitar o setup e uso do ambiente Laravel Sail. Basta rodar os comandos abaixo conforme a necessidade:
+[![PHP](https://img.shields.io/badge/PHP-8.2+-777BB4?logo=php&logoColor=white)](https://php.net)
+[![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?logo=laravel&logoColor=white)](https://laravel.com)
+[![Livewire](https://img.shields.io/badge/Livewire-4-4E56A6?logo=livewire&logoColor=white)](https://livewire.laravel.com)
+[![Docker](https://img.shields.io/badge/Docker-Sail-2496ED?logo=docker&logoColor=white)](https://laravel.com/docs/sail)
+[![Tailwind](https://img.shields.io/badge/Tailwind-4-38B2AC?logo=tailwind-css&logoColor=white)](https://tailwindcss.com)
 
-```sh
-# Sobe o ambiente Docker (Sail)
-make up
+Busca de produtos com filtros (nome, categoria, marca) em Laravel + Livewire. Ambiente via Laravel Sail (Docker).
 
-# Para os containers
-make down
+## Requisitos
 
-# Acessa o shell do app
-make shell
+- Docker e Docker Compose
+- Composer
+- Node.js/npm (build de assets)
 
-# Executa migrations
-make migrate
+## Quick start
 
-# Instala dependências PHP
-make install
-
-# Instala dependências Node.js
-make npm
-
-# Compila assets frontend
-make build
-
-# Setup completo (composer, npm, sail up)
+```bash
+git clone <url> teste-laravel-livewire && cd teste-laravel-livewire
 make setup
-
-# Para tudo e limpa containers
-make reset
 ```
 
-Assim, qualquer pessoa pode iniciar o ambiente rapidamente!
+Acesse **http://localhost:8095** (ou `APP_PORT` no `.env`).
 
-TESTE
-Implementar mecanismo de busca com filtros combinados utilizando LARAVEL
-LIVEWIRE. O ambiente deve ser baseado em Docker e o README deve conter
-descrição necessária para executar o projeto. Sua fundação deve ter: Migrations,
-factorys e seeder (para carga inicial).
-Critérios
--Código limpo
--Legibilidade
--Organização
--Estrutura de commits
-Filtros de pesquisa
--Nome do produto
--Categoria
--Marca
-Requisitos
--O filtro pode ser composto por Nome do produto (E) Categoria (E) Marca.
--Deve ser possível selecionar mais de uma Categoria ou Marca. Neste caso
-deve-se pesquisar em todas as Marcas e/ou Categorias selecionadas.
--
-Os parâmetros de pesquisa devem ser persistentes, em caso de refresh da
-página.
--
-Deve ser possível limpar os filtros de pesquisa.
-Testes automatizados
-É necessário implementar os seguintes testes de feature usando Livewire.
-*** Enviar link do projeto no github ***
+## Comandos (Makefile)
+
+| Comando | Descrição |
+|---------|------------|
+| `make setup` | Install, env, key, up, migrate, seed |
+| `make up` | Sobe containers Sail |
+| `make down` | Para containers |
+| `make shell` | Shell no container do app |
+| `make migrate` | Executa migrations |
+| `make fresh` | migrate:fresh |
+| `make fresh-seed` | migrate:fresh --seed |
+| `make seed` | Executa seeders |
+| `make cache-categories` | Carrega categorias do CSV para Redis |
+| `make build` | npm run build |
+| `make test` | php artisan test |
+| `make test-feature` | Testes Feature/Livewire |
+| `make reset` | down + remove volumes |
+
+## Estrutura
+
+| Camada | Arquivos |
+|--------|----------|
+| Data | `ProductSearchFilters`, `ProductSearchApiRequest` |
+| Repository | `ProductRepository` |
+| Service | `ProductSearchService` |
+| Controllers | `ProductController` (web), `Api\ProductController` |
+| Livewire | `ProductSearch` (filtros + query string) |
+| Seed data | `database/data/categories_pt_BR.csv`, `products_by_category_pt_BR.csv` |
+| API | GET `/api/produtos`, Swagger em `/api/documentation` |
+
+## Filtros
+
+- **Nome**: texto (contém, case-insensitive)
+- **Categoria(s)** e **Marca(s)**: múltipla escolha (OR dentro de cada; AND entre critérios)
+- Filtros na URL (query string) e botão "Limpar filtros"
+
+## Testes
+
+```bash
+make test
+make test-feature
+```
+
+Cobertura: renderização, listagem, filtros (nome/categoria/marca), combinações, limpar filtros, query string, estado vazio.
+
+## Stack
+
+Laravel 12 · Livewire 4 · Sail (PHP, PostgreSQL, Redis, RabbitMQ, Mailpit) · Tailwind CSS 4 · Vite · L5-Swagger
