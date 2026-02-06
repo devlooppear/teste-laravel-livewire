@@ -1,0 +1,222 @@
+categoria,produto
+Eletrônicos,Notebook
+Eletrônicos,Monitor LED
+Eletrônicos,Teclado sem fio
+Eletrônicos,Mouse gamer
+Eletrônicos,Webcam Full HD
+Eletrônicos,Smartwatch
+Eletrônicos,Carregador portátil
+Eletrônicos,HD externo
+Eletrônicos,Pen drive
+Eletrônicos,Caixa de som
+Celulares e Smartphones,Smartphone
+Celulares e Smartphones,Capinha
+Celulares e Smartphones,Película
+Celulares e Smartphones,Carregador rápido
+Celulares e Smartphones,Fone Bluetooth
+Celulares e Smartphones,Suporte veicular
+Celulares e Smartphones,Power bank
+Celulares e Smartphones,Cabo USB-C
+Informática,Notebook
+Informática,Monitor
+Informática,Teclado
+Informática,Mouse
+Informática,Webcam
+Informática,Impressora
+Informática,Roteador
+Informática,Switch
+Informática,SSD
+Informática,Memória RAM
+Moda Masculina,Camiseta básica
+Moda Masculina,Camiseta polo
+Moda Masculina,Calça jeans
+Moda Masculina,Bermuda sarja
+Moda Masculina,Jaqueta
+Moda Masculina,Blazer
+Moda Masculina,Cinto
+Moda Masculina,Carteira
+Moda Masculina,Mochila
+Moda Masculina,Boné
+Moda Feminina,Vestido
+Moda Feminina,Blusa
+Moda Feminina,Saia
+Moda Feminina,Calça legging
+Moda Feminina,Jaqueta
+Moda Feminina,Bolsa
+Moda Feminina,Carteira
+Moda Feminina,Lenço
+Moda Feminina,Cinto
+Moda Feminina,Bijuteria
+Calçados,Tênis corrida
+Calçados,Tênis casual
+Calçados,Sandália
+Calçados,Chinelo
+Calçados,Bota
+Calçados,Sapato social
+Calçados,Rasteirinha
+Calçados,Tênis infantil
+Casa e Cozinha,Panela antiaderente
+Casa e Cozinha,Jogo de facas
+Casa e Cozinha,Liquidificador
+Casa e Cozinha,Cafeteira
+Casa e Cozinha,Air fryer
+Casa e Cozinha,Micro-ondas
+Casa e Cozinha,Jogo de panelas
+Casa e Cozinha,Tábua de corte
+Casa e Cozinha,Porta-temperos
+Alimentos e Bebidas,Arroz 5kg
+Alimentos e Bebidas,Feijão 1kg
+Alimentos e Bebidas,Óleo 900ml
+Alimentos e Bebidas,Azeite 500ml
+Alimentos e Bebidas,Café 500g
+Alimentos e Bebidas,Leite 1L
+Alimentos e Bebidas,Biscoito
+Alimentos e Bebidas,Chocolate
+Alimentos e Bebidas,Refrigerante 2L
+Alimentos e Bebidas,Suco integral
+Alimentos e Bebidas,Água mineral
+Alimentos e Bebidas,Macarrão
+Esportes,Bola de futebol
+Esportes,Bola de vôlei
+Esportes,Luvas de goleiro
+Esportes,Corda para pular
+Esportes,Colchonete
+Esportes,Haltere
+Esportes,Garrafa esportiva
+Esportes,Boné esportivo
+Esportes,Meião
+Beleza e Perfumaria,Shampoo
+Beleza e Perfumaria,Condicionador
+Beleza e Perfumaria,Sabonete
+Beleza e Perfumaria,Creme hidratante
+Beleza e Perfumaria,Perfume
+Beleza e Perfumaria,Desodorante
+Beleza e Perfumaria,Esmalte
+Beleza e Perfumaria,Batom
+Beleza e Perfumaria,Máscara facial
+Beleza e Perfumaria,Protetor solar
+Livros,Livro de romance
+Livros,Livro técnico
+Livros,Dicionário
+Livros,Caderno
+Livros,Agenda
+Livros,Caneta
+Livros,Marca-texto
+Livros,Estojo
+Brinquedos,Boneca
+Brinquedos,Carrinho
+Brinquedos,Quebra-cabeça
+Brinquedos,Pelúcia
+Brinquedos,Boneco articulado
+Brinquedos,Jogo de tabuleiro
+Brinquedos,Massinha
+Brinquedos,Bola
+Móveis,Cadeira giratória
+Móveis,Mesa de escritório
+Móveis,Estante
+Móveis,Armário
+Móveis,Sofá
+Móveis,Cama
+Móveis,Guarda-roupa
+Móveis,Rack
+Móveis,Luminária
+Ferramentas,Chave de fenda
+Ferramentas,Furadeira
+Ferramentas,Parafusadeira
+Ferramentas,Serra
+Ferramentas,Martelo
+Ferramentas,Alicate
+Ferramentas,Trena
+Ferramentas,Kit de ferramentas
+Automóveis,Óleo para motor
+Automóveis,Filtro de óleo
+Automóveis,Filtro de ar
+Automóveis,Limpador de parabrisa
+Automóveis,Cera automotiva
+Automóveis,Compressor portátil
+Automóveis,Cabo jumper
+Pet Shop,Ração para cães
+Pet Shop,Ração para gatos
+Pet Shop,Coleira
+Pet Shop,Brinquedo para pet
+Pet Shop,Areia sanitária
+Pet Shop,Shampoo para pets
+Pet Shop,Osso
+Pet Shop,Tapete higiênico
+Farmácia,Analgésico
+Farmácia,Vitamina C
+Farmácia,Curativo
+Farmácia,Termômetro
+Farmácia,Máscara descartável
+Farmácia,Álcool em gel
+Farmácia,Soro fisiológico
+Farmácia,Pomada
+Papelaria,Caderno
+Papelaria,Caneta
+Papelaria,Lápis
+Papelaria,Borracha
+Papelaria,Apontador
+Papelaria,Régua
+Papelaria,Grampeador
+Papelaria,Clips
+Papelaria,Papel A4
+Decoração,Quadro
+Decoração,Vaso
+Decoração,Porta-retrato
+Decoração,Abajur
+Decoração,Tapete
+Decoração,Almofada
+Decoração,Espelho
+Decoração,Relógio de parede
+Jardim,Vaso de planta
+Jardim,Terra vegetal
+Jardim,Adubo
+Jardim,Regador
+Jardim,Luvas de jardinagem
+Jardim,Tesoura de poda
+Jardim,Mangueira
+Jardim,Semente
+Bebês,Fralda
+Bebês,Mamadeira
+Bebês,Chupeta
+Bebês,Carrinho de bebê
+Bebês,Cadeirinha
+Bebês,Lenço umedecido
+Bebês,Pomada para assaduras
+Bebês,Roupinha
+Games,Controle
+Games,Headset gamer
+Games,Cadeira gamer
+Games,Mouse pad
+Games,Webcam stream
+Games,Teclado mecânico
+Games,Jogo físico
+Games,Gift card
+Instrumentos Musicais,Violão
+Instrumentos Musicais,Guitarra
+Instrumentos Musicais,Ukulele
+Instrumentos Musicais,Pandeiro
+Instrumentos Musicais,Flauta
+Instrumentos Musicais,Metrônomo
+Instrumentos Musicais,Palheta
+Instrumentos Musicais,Cordas
+Filmes e Música,Fone de ouvido
+Filmes e Música,Caixa de som
+Filmes e Música,DVD
+Filmes e Música,Blu-ray
+Filmes e Música,Vinil
+Filmes e Música,Suporte para celular
+Filmes e Música,Adaptador Bluetooth
+Supermercado,Arroz
+Supermercado,Feijão
+Supermercado,Óleo
+Supermercado,Açúcar
+Supermercado,Sal
+Supermercado,Café
+Supermercado,Leite
+Supermercado,Ovo
+Supermercado,Pão
+Supermercado,Queijo
+Supermercado,Presunto
+Supermercado,Detergente
+Supermercado,Sabão em pó
