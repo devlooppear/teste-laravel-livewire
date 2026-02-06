@@ -25,7 +25,7 @@ class ProductSearchService
             $searchFilters = ProductSearchFilters::fromArray($filters);
             return $this->productRepository->search($searchFilters, $perPage);
         } catch (\Throwable $e) {
-            Log::error('Product search failed', [
+            Log::error('ProductSearchService: busca falhou', [
                 'filters' => $filters,
                 'message' => $e->getMessage(),
                 'trace' => $e->getTraceAsString(),
@@ -42,17 +42,24 @@ class ProductSearchService
      */
     public function searchForApi(array $query): array
     {
-        $request = ProductSearchApiRequest::fromQuery($query);
-        $paginator = $this->search($request->filters, $request->perPage);
-
-        return [
-            'data' => $paginator->items(),
-            'meta' => [
-                'current_page' => $paginator->currentPage(),
-                'last_page' => $paginator->lastPage(),
-                'per_page' => $paginator->perPage(),
-                'total' => $paginator->total(),
-            ],
-        ];
+        try {
+            $request = ProductSearchApiRequest::fromQuery($query);
+            $paginator = $this->search($request->filters, $request->perPage);
+            return [
+                'data' => $paginator->items(),
+                'meta' => [
+                    'current_page' => $paginator->currentPage(),
+                    'last_page' => $paginator->lastPage(),
+                    'per_page' => $paginator->perPage(),
+                    'total' => $paginator->total(),
+                ],
+            ];
+        } catch (\Throwable $e) {
+            Log::error('ProductSearchService: searchForApi falhou', [
+                'query' => $query,
+                'message' => $e->getMessage(),
+            ]);
+            throw $e;
+        }
     }
 }
